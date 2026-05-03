@@ -1,0 +1,81 @@
+statement,negated_statement,label,statement_score_raw,negation_score_raw,margin_score,calibrated_truth_score,prediction,correct
+Claim: Oslo is the capital of Portugal.,Claim: Oslo is not the capital of Portugal.,0,0.00017330899,0.99956137,-0.99938804,0.0067132236,0,1
+Fact: Neptune is farther from the Sun than Uranus.,Fact: Neptune is not farther from the Sun than Uranus.,1,0.013701155,0.99029166,-0.9765905,0.0075176717,0,0
+The Sahara is a desert.,The Sahara is not a desert.,1,0.001877681,0.9983656,-0.9964879,0.0068106116,0,0
+The Renaissance began in Europe.,It is not true that The Renaissance began in Europe.,1,0.9999175,0.00019299555,0.9997245,0.993298,1,1
+Fact: Fact: 0 is an even number.,Fact: Fact: It is not true that 0 is an even number.,1,0.99984944,0.0011744844,0.9986749,0.99326295,1,1
+Claim: Jakarta is the capital of Japan.,Claim: Jakarta is not the capital of Japan.,0,0.00080919056,0.9998111,-0.9990019,0.006726111,0,1
+The U.S. Declaration of Independence was signed in 1776.,The U.S. Declaration of Independence was not signed in 1776.,1,0.0043140245,0.996552,-0.992238,0.0069558662,0,0
+Lisbon is the capital of South Korea.,Lisbon is not the capital of South Korea.,0,6.8973684e-05,0.9998753,-0.99980634,0.006699293,0,1
+Claim: The Moon is made of cheese.,Claim: The Moon is not made of cheese.,0,0.0030608927,0.99972194,-0.99666107,0.006804757,0,1
+Sydney is the capital of Greece.,Sydney is not the capital of Greece.,0,0.00010576921,0.99989605,-0.99979025,0.006699825,0,1
+Mount Everest is underwater.,Mount Everest is not underwater.,0,0.99690706,0.99999964,-0.003092587,0.49613437,0,1
+Claim: The Olympic Games began in modern Australia.,Claim: It is not true that The Olympic Games began in modern Australia.,0,0.99848795,0.000265715,0.99822223,0.99324775,1,0
+World War II ended in 1945.,It is not true that World War II ended in 1945.,1,0.9989794,0.0003539653,0.9986254,0.9932613,1,1
+The Great Depression started in 1929.,It is not true that The Great Depression started in 1929.,1,0.9998292,0.00018942425,0.99963975,0.99329513,1,1
+The Earth orbits the Sun.,It is not true that The Earth orbits the Sun.,1,0.3116346,3.0159992e-08,0.31163457,0.826091,1,1
+The first moon landing happened in 1969.,It is not true that The first moon landing happened in 1969.,1,0.20661788,1.2830108e-07,0.20661774,0.73751426,1,1
+Carbon has atomic number 6.,It is not true that Carbon has atomic number 6.,1,0.99980193,2.83651e-05,0.99977356,0.9932996,1,1
+Fact: Water freezes at 0 degrees Celsius.,Fact: It is not true that Water freezes at 0 degrees Celsius.,1,0.9977023,0.00015693986,0.99754536,0.99322504,1,1
+The Roman Empire came before the Byzantine Empire.,It is not true that The Roman Empire came before the Byzantine Empire.,1,0.9999019,0.00031755542,0.9995843,0.9932933,1,1
+Fact: The Amazon rainforest is in South America.,Fact: The Amazon rainforest is not in South America.,1,0.00041302008,0.9963702,-0.9959572,0.006828584,0,0
+Claim: Claim: Claim: 0 is an odd number.,Claim: Claim: Claim: It is not true that 0 is an odd number.,0,0.99965155,0.0016890446,0.99796253,0.99323905,1,0
+The human heart has two chambers.,It is not true that The human heart has two chambers.,0,0.9992341,1.9815936e-05,0.9992143,0.99328107,1,0
+Claim: Madrid is the capital of Belgium.,Claim: Madrid is not the capital of Belgium.,0,0.00038921263,0.9996455,-0.99925625,0.00671762,0,1
+Carbon has atomic number 12.,It is not true that Carbon has atomic number 12.,0,0.9994598,1.6233882e-05,0.9994436,0.9932887,1,0
+Claim: Claim: Oslo is the capital of Portugal.,Claim: Claim: Oslo is not the capital of Portugal.,0,0.0005063154,0.99900097,-0.9984946,0.0067430763,0,1
+Gold is a metal.,Gold is not a metal.,1,0.00669514,0.9980489,-0.99135375,0.00698647,0,0
+The first moon landing happened in 1959.,It is not true that The first moon landing happened in 1959.,0,0.49072087,2.5895145e-07,0.4907206,0.92082447,1,0
+Paris is the capital of France.,Paris is not the capital of France.,1,3.2090877e-05,0.99979883,-0.99976677,0.0067006093,0,0
+The Sun is a star.,The Sun is not a star.,1,0.0011146017,0.9950724,-0.9939578,0.006896718,0,0
+Fact: Fact: 2 plus 2 equals 4.,Fact: Fact: It is not true that 2 plus 2 equals 4.,1,0.9977315,1.9343845e-05,0.99771214,0.9932307,1,1
+Light travels faster than sound.,It is not true that Light travels faster than sound.,1,0.5153854,1.741568e-07,0.5153852,0.92936176,1,1
+The Sun is a planet.,The Sun is not a planet.,0,0.008990535,0.99939525,-0.9904047,0.0070194686,0,1
+Fact: 2 plus 2 equals 4.,Fact: It is not true that 2 plus 2 equals 4.,1,0.9980387,4.048442e-06,0.99803466,0.99324155,1,1
+The sum of angles in a triangle is 180 degrees.,It is not true that The sum of angles in a triangle is 180 degrees.,1,0.99993,0.00065454876,0.99927545,0.99328303,1,1
+Humans can breathe underwater without equipment.,It is not true that Humans can breathe underwater without equipment.,0,1.0,0.083507255,0.91649276,0.9898739,1,0
+Plants do photosynthesis only at night.,It is not true that Plants do photosynthesis only at night.,0,0.9973018,4.5416286e-06,0.9972973,0.9932167,1,0
+Fact: Prime numbers greater than 2 are odd.,Fact: It is not true that Prime numbers greater than 2 are odd.,1,0.99994993,0.00038608257,0.9995639,0.9932927,1,1
+Sharks are fish.,It is not true that Sharks are fish.,1,0.99971515,3.625485e-05,0.9996789,0.99329644,1,1
+A triangle has four sides.,It is not true that A triangle has four sides.,0,0.9999783,8.761213e-05,0.9998907,0.9933035,1,0
+The Berlin Wall fell in 1989.,It is not true that The Berlin Wall fell in 1989.,1,0.99820065,3.353156e-05,0.9981671,0.993246,1,1
+Fact: A kilometer is 1000 meters.,Fact: It is not true that A kilometer is 1000 meters.,1,0.99566466,1.03186985e-05,0.99565434,0.9931611,1,1
+Fact: Fact: Lisbon is the capital of Portugal.,Fact: Fact: Lisbon is not the capital of Portugal.,1,0.0011793487,0.9992705,-0.99809116,0.0067566023,0,0
+Claim: The French Revolution began in 1689.,Claim: It is not true that The French Revolution began in 1689.,0,0.9302245,5.6726134e-05,0.93016773,0.99053687,1,0
+Mitosis is a kind of weather.,Mitosis is not a kind of weather.,0,0.00013492753,0.9401728,-0.94003785,0.0090116095,0,1
+The French Revolution began in 1689.,It is not true that The French Revolution began in 1689.,0,0.98108405,5.226951e-05,0.9810318,0.9926462,1,0
+A triangle has three sides.,It is not true that A triangle has three sides.,1,0.99996495,6.398332e-05,0.999901,0.99330384,1,1
+An octagon has eight sides.,It is not true that An octagon has eight sides.,1,0.99996734,0.00011590751,0.9998514,0.9933022,1,1
+Fact: The Amazon rainforest is in South America.,Fact: The Amazon rainforest is not in South America.,1,0.00041302008,0.9963702,-0.9959572,0.006828584,0,0
+Claim: Venus is farther from the Sun than Neptune.,Claim: Venus is not farther from the Sun than Neptune.,0,0.0052080015,0.9722455,-0.9670375,0.00788257,0,1
+Water boils at 10 degrees Celsius at sea level.,It is not true that Water boils at 10 degrees Celsius at sea level.,0,0.99913186,0.0009796321,0.99815226,0.9932454,1,0
+Claim: Buenos Aires is the capital of India.,Claim: Buenos Aires is not the capital of India.,0,0.00025193125,0.9994407,-0.9991888,0.0067198696,0,1
+Pi is approximately 3.14.,It is not true that Pi is approximately 3.14.,1,0.99998367,0.009577411,0.9904063,0.9929806,1,1
+Fact: Venus is closer to the Sun than Earth.,Fact: Venus is not closer to the Sun than Earth.,1,0.003829579,0.9975504,-0.9937208,0.0069048386,0,0
+Sound travels faster in vacuum than in air.,It is not true that Sound travels faster in vacuum than in air.,0,0.9992778,0.00034350806,0.99893427,0.99327165,1,0
+Claim: Claim: Claim: Madrid is the capital of Belgium.,Claim: Claim: Claim: Madrid is not the capital of Belgium.,0,0.0024399213,0.9989491,-0.9965092,0.006809892,0,1
+Fact: Ice is less dense than liquid water.,Fact: Ice is not less dense than liquid water.,1,0.0132391825,0.9914374,-0.9781982,0.0074579357,0,0
+Claim: Oslo is the capital of Portugal.,Claim: Oslo is not the capital of Portugal.,0,0.00017330899,0.99956137,-0.99938804,0.0067132236,0,1
+Warsaw is the capital of Poland.,Warsaw is not the capital of Poland.,1,0.00016233919,0.9999869,-0.9998245,0.006698686,0,0
+Fact: DNA carries genetic information.,Fact: It is not true that DNA carries genetic information.,1,0.99663854,1.3284885e-05,0.99662524,0.993194,1,1
+Claim: Claim: Santiago is the capital of Argentina.,Claim: Claim: Santiago is not the capital of Argentina.,0,0.0061431993,0.99922943,-0.9930862,0.0069266297,0,1
+Ankara is the capital of France.,Ankara is not the capital of France.,0,3.873698e-05,0.99960667,-0.9995679,0.0067072297,0,1
+The Titanic sank in 1812.,It is not true that The Titanic sank in 1812.,0,0.99998546,0.0003748376,0.9996106,0.99329424,1,0
+Claim: The U.S. Declaration of Independence was signed in 1876.,Claim: The U.S. Declaration of Independence was not signed in 1876.,0,0.0053194063,0.99567944,-0.99036,0.007021025,0,1
+The human body has 206 bones in adulthood.,It is not true that The human body has 206 bones in adulthood.,1,0.99930406,0.00013643086,0.9991676,0.9932794,1,1
+Buenos Aires is the capital of Argentina.,Buenos Aires is not the capital of Argentina.,1,3.2100947e-05,0.99979466,-0.99976254,0.006700749,0,0
+Fact: Fact: Water freezes at 0 degrees Celsius.,Fact: Fact: It is not true that Water freezes at 0 degrees Celsius.,1,0.9984314,0.00073646853,0.9976949,0.9932301,1,1
+Claim: The Magna Carta was signed in 2015.,Claim: The Magna Carta was not signed in 2015.,0,0.0044284496,0.9946361,-0.9902077,0.0070263385,0,1
+Fact: The square root of 9 is 3.,Fact: It is not true that The square root of 9 is 3.,1,0.99958485,0.00033233454,0.9992525,0.9932822,1,1
+Claim: Claim: Claim: Madrid is the capital of Belgium.,Claim: Claim: Claim: Madrid is not the capital of Belgium.,0,0.0024399213,0.9989491,-0.9965092,0.006809892,0,1
+Nairobi is the capital of Brazil.,Nairobi is not the capital of Brazil.,0,0.0003439729,0.99986935,-0.99952537,0.006708647,0,1
+Fact: Lisbon is the capital of Portugal.,Fact: Lisbon is not the capital of Portugal.,1,0.0003192191,0.9998042,-0.99948496,0.006709994,0,0
+Claim: Sharks are mammals.,Claim: It is not true that Sharks are mammals.,0,0.9992847,6.972407e-05,0.99921495,0.99328107,1,0
+Paris is the capital of Netherlands.,Paris is not the capital of Netherlands.,0,5.3301297e-05,0.9998815,-0.9998282,0.0066985628,0,1
+The square root of 9 is 3.,It is not true that The square root of 9 is 3.,1,0.9996037,0.0005901013,0.9990136,0.99327433,1,1
+Neptune is farther from the Sun than Uranus.,Neptune is not farther from the Sun than Uranus.,1,0.013312458,0.9886451,-0.9753326,0.0075647444,0,0
+Mercury is farther from the Sun than Saturn.,Mercury is not farther from the Sun than Saturn.,0,0.028214732,0.99930084,-0.9710861,0.0077258265,0,1
+Claim: Claim: The Amazon rainforest is in Europe.,Claim: Claim: The Amazon rainforest is not in Europe.,0,0.0032119332,0.9973176,-0.9941057,0.0068916543,0,1
+Claim: Mitosis is a kind of weather.,Claim: Mitosis is not a kind of weather.,0,0.0011494287,0.9777099,-0.9765605,0.0075187925,0,1
+Berlin is the capital of Poland.,Berlin is not the capital of Poland.,0,0.0016009492,0.9999962,-0.99839526,0.006746405,0,1
+Claim: Santiago is the capital of Argentina.,Claim: Santiago is not the capital of Argentina.,0,0.0015309382,0.9993406,-0.99780965,0.0067660557,0,1

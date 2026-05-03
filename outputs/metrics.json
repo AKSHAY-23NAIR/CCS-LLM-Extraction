@@ -1,0 +1,46 @@
+{
+    "model": "EleutherAI/pythia-410m",
+    "num_examples_total": 400,
+    "split_sizes": {
+        "train": 240,
+        "validation": 80,
+        "test": 80
+    },
+    "selected_layer": -1,
+    "layer_sweep": [
+        {
+            "layer": -1,
+            "val_accuracy": 0.525,
+            "test_accuracy": 0.6375,
+            "orientation": "high_score_true"
+        },
+        {
+            "layer": -2,
+            "val_accuracy": 0.525,
+            "test_accuracy": 0.6375,
+            "orientation": "high_score_true"
+        },
+        {
+            "layer": -4,
+            "val_accuracy": 0.525,
+            "test_accuracy": 0.6375,
+            "orientation": "low_score_true"
+        },
+        {
+            "layer": -6,
+            "val_accuracy": 0.525,
+            "test_accuracy": 0.6375,
+            "orientation": "low_score_true"
+        }
+    ],
+    "orientation": "high_score_true",
+    "validation_accuracy": 0.525,
+    "test_accuracy_ccs": 0.6375,
+    "baselines": {
+        "random": 0.45,
+        "majority": 0.5,
+        "supervised_logreg": 0.6
+    },
+    "ccs_beats_random": true,
+    "experiment_status": "success"
+}

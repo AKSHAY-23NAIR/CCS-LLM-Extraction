@@ -1,0 +1,401 @@
+statement,negated_statement,label
+Claim: The Sahara is a rainforest.,Claim: It is not true that The Sahara is a rainforest.,0
+Claim: The sum of angles in a triangle is 90 degrees.,Claim: It is not true that The sum of angles in a triangle is 90 degrees.,0
+Fact: An octagon has eight sides.,Fact: It is not true that An octagon has eight sides.,1
+Warsaw is the capital of Poland.,Warsaw is not the capital of Poland.,1
+Claim: Claim: The Berlin Wall fell in 1970.,Claim: Claim: It is not true that The Berlin Wall fell in 1970.,0
+Fact: Ancient Egypt built pyramids.,Fact: It is not true that Ancient Egypt built pyramids.,1
+Claim: The human heart has two chambers.,Claim: It is not true that The human heart has two chambers.,0
+Fact: Ancient Egypt built pyramids.,Fact: It is not true that Ancient Egypt built pyramids.,1
+Claim: Ancient Egypt built skyscrapers of glass.,Claim: It is not true that Ancient Egypt built skyscrapers of glass.,0
+Fact: Fact: The Earth orbits the Sun.,Fact: Fact: It is not true that The Earth orbits the Sun.,1
+5 times 6 equals 20.,It is not true that 5 times 6 equals 20.,0
+Rome is the capital of Italy.,Rome is not the capital of Italy.,1
+Fact: Fact: Canberra is the capital of Australia.,Fact: Fact: Canberra is not the capital of Australia.,1
+Claim: Warsaw is the capital of Finland.,Claim: Warsaw is not the capital of Finland.,0
+Claim: The industrial revolution started on Mars.,Claim: It is not true that The industrial revolution started on Mars.,0
+Claim: Claim: Brasilia is the capital of Poland.,Claim: Claim: Brasilia is not the capital of Poland.,0
+Claim: Claim: Helsinki is the capital of Canada.,Claim: Claim: Helsinki is not the capital of Canada.,0
+Berlin is the capital of Kenya.,Berlin is not the capital of Kenya.,0
+Fact: Fact: Paris is the capital of France.,Fact: Fact: Paris is not the capital of France.,1
+Fact: A right angle measures 90 degrees.,Fact: It is not true that A right angle measures 90 degrees.,1
+Fact: The Moon orbits Earth.,Fact: It is not true that The Moon orbits Earth.,1
+Canberra is the capital of Australia.,Canberra is not the capital of Australia.,1
+Fact: Fact: Buenos Aires is the capital of Argentina.,Fact: Fact: Buenos Aires is not the capital of Argentina.,1
+Fact: Fact: The Titanic sank in 1912.,Fact: Fact: It is not true that The Titanic sank in 1912.,1
+Claim: The Sun is a planet.,Claim: It is not true that The Sun is a planet.,0
+Fact: Fact: Fact: Fact: New Delhi is the capital of India.,Fact: Fact: Fact: Fact: New Delhi is not the capital of India.,1
+Claim: Helsinki is the capital of Canada.,Claim: Helsinki is not the capital of Canada.,0
+The Moon orbits Earth.,It is not true that The Moon orbits Earth.,1
+Claim: Claim: 0 is an odd number.,Claim: Claim: It is not true that 0 is an odd number.,0
+Fact: The Titanic sank in 1912.,Fact: It is not true that The Titanic sank in 1912.,1
+New Delhi is the capital of India.,New Delhi is not the capital of India.,1
+Fact: Fact: Light travels faster than sound.,Fact: Fact: It is not true that Light travels faster than sound.,1
+Fact: Helsinki is the capital of Finland.,Fact: Helsinki is not the capital of Finland.,1
+Claim: Ottawa is the capital of India.,Claim: Ottawa is not the capital of India.,0
+Claim: Mars is the largest planet in the Solar System.,Claim: It is not true that Mars is the largest planet in the Solar System.,0
+Claim: Claim: Claim: Ancient Egypt built skyscrapers of glass.,Claim: Claim: Claim: It is not true that Ancient Egypt built skyscrapers of glass.,0
+Claim: Claim: Bats are birds.,Claim: Claim: It is not true that Bats are birds.,0
+Fact: A triangle has three sides.,Fact: It is not true that A triangle has three sides.,1
+Fact: Jupiter is the largest planet in the Solar System.,Fact: It is not true that Jupiter is the largest planet in the Solar System.,1
+Claim: Claim: Stockholm is the capital of Italy.,Claim: Claim: Stockholm is not the capital of Italy.,0
+Fact: The Earth orbits the Sun.,Fact: It is not true that The Earth orbits the Sun.,1
+Ancient Egypt built pyramids.,It is not true that Ancient Egypt built pyramids.,1
+Fact: Fact: A triangle has three sides.,Fact: Fact: It is not true that A triangle has three sides.,1
+Claim: Claim: Claim: Madrid is the capital of Turkey.,Claim: Claim: Claim: Madrid is not the capital of Turkey.,0
+The sum of angles in a triangle is 90 degrees.,It is not true that The sum of angles in a triangle is 90 degrees.,0
+Claim: Water freezes at 50 degrees Celsius.,Claim: It is not true that Water freezes at 50 degrees Celsius.,0
+Claim: Madrid is the capital of Turkey.,Claim: Madrid is not the capital of Turkey.,0
+Claim: The Moon is made of cheese.,Claim: It is not true that The Moon is made of cheese.,0
+Claim: 7 is not a prime number.,Claim: It is not true that 7 is not a prime number.,0
+Madrid is the capital of Spain.,Madrid is not the capital of Spain.,1
+Fact: Fact: Paris is the capital of France.,Fact: Fact: Paris is not the capital of France.,1
+Claim: Claim: Claim: Lisbon is the capital of Mexico.,Claim: Claim: Claim: Lisbon is not the capital of Mexico.,0
+Claim: Ottawa is the capital of India.,Claim: Ottawa is not the capital of India.,0
+Fact: Fact: The Titanic sank in 1912.,Fact: Fact: It is not true that The Titanic sank in 1912.,1
+0 is an odd number.,It is not true that 0 is an odd number.,0
+Claim: Claim: Water freezes at 50 degrees Celsius.,Claim: Claim: It is not true that Water freezes at 50 degrees Celsius.,0
+Claim: Claim: A right angle measures 45 degrees.,Claim: Claim: It is not true that A right angle measures 45 degrees.,0
+Claim: Claim: Whales are reptiles.,Claim: Claim: It is not true that Whales are reptiles.,0
+Claim: Claim: Claim: Brasilia is the capital of Poland.,Claim: Claim: Claim: Brasilia is not the capital of Poland.,0
+Claim: Claim: Claim: Stockholm is the capital of Italy.,Claim: Claim: Claim: Stockholm is not the capital of Italy.,0
+Fact: Fact: Water freezes at 0 degrees Celsius.,Fact: Fact: It is not true that Water freezes at 0 degrees Celsius.,1
+Fact: Cairo is the capital of Egypt.,Fact: Cairo is not the capital of Egypt.,1
+Stockholm is the capital of Sweden.,Stockholm is not the capital of Sweden.,1
+Ankara is the capital of Turkey.,Ankara is not the capital of Turkey.,1
+Claim: Tokyo is the capital of Spain.,Claim: Tokyo is not the capital of Spain.,0
+Mexico City is the capital of Mexico.,Mexico City is not the capital of Mexico.,1
+Fact: Rome is the capital of Italy.,Fact: Rome is not the capital of Italy.,1
+The Berlin Wall fell in 1989.,It is not true that The Berlin Wall fell in 1989.,1
+Claim: Berlin is the capital of Kenya.,Claim: Berlin is not the capital of Kenya.,0
+Fact: Gold is a metal.,Fact: It is not true that Gold is a metal.,1
+The chemical symbol for water is H2O.,It is not true that The chemical symbol for water is H2O.,1
+Buenos Aires is the capital of Norway.,Buenos Aires is not the capital of Norway.,0
+Fact: The industrial revolution started in Britain.,Fact: It is not true that The industrial revolution started in Britain.,1
+Fact: Fact: 7 is a prime number.,Fact: Fact: It is not true that 7 is a prime number.,1
+Mercury is the closest planet to the Sun.,It is not true that Mercury is the closest planet to the Sun.,1
+The chemical symbol for water is CO2.,It is not true that The chemical symbol for water is CO2.,0
+Fact: Warsaw is the capital of Poland.,Fact: Warsaw is not the capital of Poland.,1
+Claim: DNA is made only of protein.,Claim: It is not true that DNA is made only of protein.,0
+Fact: Fact: Fact: New Delhi is the capital of India.,Fact: Fact: Fact: New Delhi is not the capital of India.,1
+Sharks are fish.,It is not true that Sharks are fish.,1
+Fact: The Titanic sank in 1912.,Fact: It is not true that The Titanic sank in 1912.,1
+Fact: Fact: The Titanic sank in 1912.,Fact: Fact: It is not true that The Titanic sank in 1912.,1
+Claim: Claim: Helsinki is the capital of Canada.,Claim: Claim: Helsinki is not the capital of Canada.,0
+Claim: Claim: The Sun is a planet.,Claim: Claim: It is not true that The Sun is a planet.,0
+Fact: A right angle measures 90 degrees.,Fact: It is not true that A right angle measures 90 degrees.,1
+Fact: Nairobi is the capital of Kenya.,Fact: Nairobi is not the capital of Kenya.,1
+Fact: 10 is greater than 7.,Fact: It is not true that 10 is greater than 7.,1
+The U.S. Declaration of Independence was signed in 1876.,It is not true that The U.S. Declaration of Independence was signed in 1876.,0
+Claim: Claim: Claim: The Sun is a planet.,Claim: Claim: Claim: It is not true that The Sun is a planet.,0
+World War II ended in 1945.,It is not true that World War II ended in 1945.,1
+Fact: Fact: Fact: Mexico City is the capital of Mexico.,Fact: Fact: Fact: Mexico City is not the capital of Mexico.,1
+Fact: A triangle has three sides.,Fact: It is not true that A triangle has three sides.,1
+Claim: Claim: Claim: Ankara is the capital of France.,Claim: Claim: Claim: Ankara is not the capital of France.,0
+Fact: Fact: Fact: New Delhi is the capital of India.,Fact: Fact: Fact: New Delhi is not the capital of India.,1
+Fact: Jupiter is the largest planet in the Solar System.,Fact: It is not true that Jupiter is the largest planet in the Solar System.,1
+Claim: The first moon landing happened in 1959.,Claim: It is not true that The first moon landing happened in 1959.,0
+The Moon is made of cheese.,It is not true that The Moon is made of cheese.,0
+Helsinki is the capital of Finland.,Helsinki is not the capital of Finland.,1
+The Titanic sank in 1812.,It is not true that The Titanic sank in 1812.,0
+The Sun is a planet.,It is not true that The Sun is a planet.,0
+Fact: Paris is the capital of France.,Fact: Paris is not the capital of France.,1
+Claim: Bats are birds.,Claim: It is not true that Bats are birds.,0
+New Delhi is the capital of Portugal.,New Delhi is not the capital of Portugal.,0
+Fact: Fact: Jupiter is the largest planet in the Solar System.,Fact: Fact: It is not true that Jupiter is the largest planet in the Solar System.,1
+Claim: Nairobi is the capital of Egypt.,Claim: Nairobi is not the capital of Egypt.,0
+Claim: A right angle measures 45 degrees.,Claim: It is not true that A right angle measures 45 degrees.,0
+The Sun is a star.,It is not true that The Sun is a star.,1
+Ankara is the capital of France.,Ankara is not the capital of France.,0
+Fact: Canberra is the capital of Australia.,Fact: Canberra is not the capital of Australia.,1
+Oslo is the capital of Norway.,Oslo is not the capital of Norway.,1
+Athens is the capital of Brazil.,Athens is not the capital of Brazil.,0
+Claim: Sharks are mammals.,Claim: It is not true that Sharks are mammals.,0
+Fact: DNA carries genetic information.,Fact: It is not true that DNA carries genetic information.,1
+Fact: Fact: Fact: An octagon has eight sides.,Fact: Fact: Fact: It is not true that An octagon has eight sides.,1
+The industrial revolution started on Mars.,It is not true that The industrial revolution started on Mars.,0
+Fact: Fact: Helsinki is the capital of Finland.,Fact: Fact: Helsinki is not the capital of Finland.,1
+Fact: World War II ended in 1945.,Fact: It is not true that World War II ended in 1945.,1
+Fact: Fact: Stockholm is the capital of Sweden.,Fact: Fact: Stockholm is not the capital of Sweden.,1
+The Great Depression started in 1829.,It is not true that The Great Depression started in 1829.,0
+Fact: The first moon landing happened in 1969.,Fact: It is not true that The first moon landing happened in 1969.,1
+Fact: The Sun is a star.,Fact: It is not true that The Sun is a star.,1
+Gold is a gas at room temperature.,It is not true that Gold is a gas at room temperature.,0
+Claim: 7 is not a prime number.,Claim: It is not true that 7 is not a prime number.,0
+DNA carries genetic information.,It is not true that DNA carries genetic information.,1
+Cairo is the capital of Japan.,Cairo is not the capital of Japan.,0
+Fact: Fact: Warsaw is the capital of Poland.,Fact: Fact: Warsaw is not the capital of Poland.,1
+Claim: 0 is an odd number.,Claim: It is not true that 0 is an odd number.,0
+Fact: Nairobi is the capital of Kenya.,Fact: Nairobi is not the capital of Kenya.,1
+Fact: Light travels faster than sound.,Fact: It is not true that Light travels faster than sound.,1
+Claim: Claim: Lisbon is the capital of Mexico.,Claim: Claim: Lisbon is not the capital of Mexico.,0
+Claim: Claim: Claim: Claim: Whales are reptiles.,Claim: Claim: Claim: Claim: It is not true that Whales are reptiles.,0
+Fact: The Titanic sank in 1912.,Fact: It is not true that The Titanic sank in 1912.,1
+Mars is the largest planet in the Solar System.,It is not true that Mars is the largest planet in the Solar System.,0
+The Atlantic Ocean is the largest ocean.,It is not true that The Atlantic Ocean is the largest ocean.,0
+Claim: Claim: Ankara is the capital of France.,Claim: Claim: Ankara is not the capital of France.,0
+Claim: The industrial revolution started on Mars.,Claim: It is not true that The industrial revolution started on Mars.,0
+The Sahara is a rainforest.,It is not true that The Sahara is a rainforest.,0
+Fact: Fact: Fact: Fact: A right angle measures 90 degrees.,Fact: Fact: Fact: Fact: It is not true that A right angle measures 90 degrees.,1
+Fact: A triangle has three sides.,Fact: It is not true that A triangle has three sides.,1
+Plants perform photosynthesis.,It is not true that Plants perform photosynthesis.,1
+Fact: 7 is a prime number.,Fact: It is not true that 7 is a prime number.,1
+Fact: Fact: Fact: Fact: A right angle measures 90 degrees.,Fact: Fact: Fact: Fact: It is not true that A right angle measures 90 degrees.,1
+Fact: A triangle has three sides.,Fact: It is not true that A triangle has three sides.,1
+Claim: Claim: Madrid is the capital of Turkey.,Claim: Claim: Madrid is not the capital of Turkey.,0
+The U.S. Declaration of Independence was signed in 1776.,It is not true that The U.S. Declaration of Independence was signed in 1776.,1
+Claim: The human heart has two chambers.,Claim: It is not true that The human heart has two chambers.,0
+The first moon landing happened in 1959.,It is not true that The first moon landing happened in 1959.,0
+Claim: Claim: Stockholm is the capital of Italy.,Claim: Claim: Stockholm is not the capital of Italy.,0
+Fact: Fact: A triangle has three sides.,Fact: Fact: It is not true that A triangle has three sides.,1
+Fact: The Earth orbits the Sun.,Fact: It is not true that The Earth orbits the Sun.,1
+Fact: Fact: Mexico City is the capital of Mexico.,Fact: Fact: Mexico City is not the capital of Mexico.,1
+Claim: Claim: Claim: The Earth is flat.,Claim: Claim: Claim: It is not true that The Earth is flat.,0
+Water boils at 10 degrees Celsius at sea level.,It is not true that Water boils at 10 degrees Celsius at sea level.,0
+Fact: Fact: Fact: Nairobi is the capital of Kenya.,Fact: Fact: Fact: Nairobi is not the capital of Kenya.,1
+Claim: A triangle has four sides.,Claim: It is not true that A triangle has four sides.,0
+Fact: Ankara is the capital of Turkey.,Fact: Ankara is not the capital of Turkey.,1
+Claim: Buenos Aires is the capital of Norway.,Claim: Buenos Aires is not the capital of Norway.,0
+Fact: Fact: Fact: New Delhi is the capital of India.,Fact: Fact: Fact: New Delhi is not the capital of India.,1
+Fact: Fact: Paris is the capital of France.,Fact: Fact: Paris is not the capital of France.,1
+World War II ended in 1930.,It is not true that World War II ended in 1930.,0
+Fact: Buenos Aires is the capital of Argentina.,Fact: Buenos Aires is not the capital of Argentina.,1
+Claim: Claim: Athens is the capital of Brazil.,Claim: Claim: Athens is not the capital of Brazil.,0
+Claim: Rome is the capital of Sweden.,Claim: Rome is not the capital of Sweden.,0
+The French Revolution began in 1789.,It is not true that The French Revolution began in 1789.,1
+A right angle measures 45 degrees.,It is not true that A right angle measures 45 degrees.,0
+Claim: Ankara is the capital of France.,Claim: Ankara is not the capital of France.,0
+Ancient Egypt built skyscrapers of glass.,It is not true that Ancient Egypt built skyscrapers of glass.,0
+Whales are mammals.,It is not true that Whales are mammals.,1
+Claim: The first iPhone was released in 1980.,Claim: It is not true that The first iPhone was released in 1980.,0
+Claim: Athens is the capital of Brazil.,Claim: Athens is not the capital of Brazil.,0
+Fact: The Pacific Ocean is the largest ocean.,Fact: It is not true that The Pacific Ocean is the largest ocean.,1
+Claim: Claim: The Sahara is a rainforest.,Claim: Claim: It is not true that The Sahara is a rainforest.,0
+Claim: 5 times 6 equals 20.,Claim: It is not true that 5 times 6 equals 20.,0
+Fact: Jupiter is the largest planet in the Solar System.,Fact: It is not true that Jupiter is the largest planet in the Solar System.,1
+Claim: Gold is a gas at room temperature.,Claim: It is not true that Gold is a gas at room temperature.,0
+Fact: The first moon landing happened in 1969.,Fact: It is not true that The first moon landing happened in 1969.,1
+Claim: Lisbon is the capital of Mexico.,Claim: Lisbon is not the capital of Mexico.,0
+Claim: Claim: Claim: The Earth is flat.,Claim: Claim: Claim: It is not true that The Earth is flat.,0
+Fact: World War II ended in 1945.,Fact: It is not true that World War II ended in 1945.,1
+Claim: Claim: Warsaw is the capital of Finland.,Claim: Claim: Warsaw is not the capital of Finland.,0
+Fact: Fact: Fact: The Titanic sank in 1912.,Fact: Fact: Fact: It is not true that The Titanic sank in 1912.,1
+Claim: 100 divided by 4 equals 40.,Claim: It is not true that 100 divided by 4 equals 40.,0
+Claim: Claim: Whales are reptiles.,Claim: Claim: It is not true that Whales are reptiles.,0
+Mercury is farther from the Sun than Saturn.,It is not true that Mercury is farther from the Sun than Saturn.,0
+Fact: Fact: The French Revolution began in 1789.,Fact: Fact: It is not true that The French Revolution began in 1789.,1
+Fact: Fact: Nairobi is the capital of Kenya.,Fact: Fact: Nairobi is not the capital of Kenya.,1
+2 plus 2 equals 4.,It is not true that 2 plus 2 equals 4.,1
+Fact: Fact: Fact: Fact: The Titanic sank in 1912.,Fact: Fact: Fact: Fact: It is not true that The Titanic sank in 1912.,1
+Fact: The Sun is a star.,Fact: It is not true that The Sun is a star.,1
+Claim: Mercury is farther from the Sun than Saturn.,Claim: It is not true that Mercury is farther from the Sun than Saturn.,0
+Fact: Fact: New Delhi is the capital of India.,Fact: Fact: New Delhi is not the capital of India.,1
+Claim: Claim: Claim: Helsinki is the capital of Canada.,Claim: Claim: Claim: Helsinki is not the capital of Canada.,0
+Bats are birds.,It is not true that Bats are birds.,0
+Claim: Claim: The human heart has two chambers.,Claim: Claim: It is not true that The human heart has two chambers.,0
+Paris is the capital of France.,Paris is not the capital of France.,1
+Oslo is the capital of Australia.,Oslo is not the capital of Australia.,0
+Claim: The Earth is flat.,Claim: It is not true that The Earth is flat.,0
+Buenos Aires is the capital of Argentina.,Buenos Aires is not the capital of Argentina.,1
+Claim: Ankara is the capital of France.,Claim: Ankara is not the capital of France.,0
+The Great Depression started in 1929.,It is not true that The Great Depression started in 1929.,1
+Fact: Fact: Fact: 7 is a prime number.,Fact: Fact: Fact: It is not true that 7 is a prime number.,1
+Fact: New Delhi is the capital of India.,Fact: New Delhi is not the capital of India.,1
+Claim: Claim: 0 is an odd number.,Claim: Claim: It is not true that 0 is an odd number.,0
+The human heart has two chambers.,It is not true that The human heart has two chambers.,0
+Fact: Fact: Fact: A triangle has three sides.,Fact: Fact: Fact: It is not true that A triangle has three sides.,1
+The Berlin Wall fell in 1970.,It is not true that The Berlin Wall fell in 1970.,0
+Claim: Claim: Claim: Lisbon is the capital of Mexico.,Claim: Claim: Claim: Lisbon is not the capital of Mexico.,0
+Canberra is the capital of Germany.,Canberra is not the capital of Germany.,0
+Claim: The Great Depression started in 1829.,Claim: It is not true that The Great Depression started in 1829.,0
+Fact: The Great Depression started in 1929.,Fact: It is not true that The Great Depression started in 1929.,1
+Claim: Claim: Plants do photosynthesis only at night.,Claim: Claim: It is not true that Plants do photosynthesis only at night.,0
+Fact: Fact: Fact: The Titanic sank in 1912.,Fact: Fact: Fact: It is not true that The Titanic sank in 1912.,1
+Gold is a metal.,It is not true that Gold is a metal.,1
+The square root of 9 is 4.,It is not true that The square root of 9 is 4.,0
+Claim: Claim: Lisbon is the capital of Mexico.,Claim: Claim: Lisbon is not the capital of Mexico.,0
+Fact: The chemical symbol for water is H2O.,Fact: It is not true that The chemical symbol for water is H2O.,1
+The Titanic sank in 1912.,It is not true that The Titanic sank in 1912.,1
+Claim: Sharks are mammals.,Claim: It is not true that Sharks are mammals.,0
+Claim: The Berlin Wall fell in 1970.,Claim: It is not true that The Berlin Wall fell in 1970.,0
+Brasilia is the capital of Brazil.,Brasilia is not the capital of Brazil.,1
+Sharks are mammals.,It is not true that Sharks are mammals.,0
+Fact: New Delhi is the capital of India.,Fact: New Delhi is not the capital of India.,1
+Warsaw is the capital of Finland.,Warsaw is not the capital of Finland.,0
+Fact: Fact: New Delhi is the capital of India.,Fact: Fact: New Delhi is not the capital of India.,1
+Claim: Claim: Mars is the largest planet in the Solar System.,Claim: Claim: It is not true that Mars is the largest planet in the Solar System.,0
+Fact: Fact: An octagon has eight sides.,Fact: Fact: It is not true that An octagon has eight sides.,1
+Fact: Plants perform photosynthesis.,Fact: It is not true that Plants perform photosynthesis.,1
+Claim: A right angle measures 45 degrees.,Claim: It is not true that A right angle measures 45 degrees.,0
+Whales are reptiles.,It is not true that Whales are reptiles.,0
+Fact: Fact: Fact: The Titanic sank in 1912.,Fact: Fact: Fact: It is not true that The Titanic sank in 1912.,1
+Lisbon is the capital of Portugal.,Lisbon is not the capital of Portugal.,1
+Water freezes at 50 degrees Celsius.,It is not true that Water freezes at 50 degrees Celsius.,0
+Fact: The U.S. Declaration of Independence was signed in 1776.,Fact: It is not true that The U.S. Declaration of Independence was signed in 1776.,1
+Fact: Canberra is the capital of Australia.,Fact: Canberra is not the capital of Australia.,1
+Fact: Fact: New Delhi is the capital of India.,Fact: Fact: New Delhi is not the capital of India.,1
+The first iPhone was released in 2007.,It is not true that The first iPhone was released in 2007.,1
+Fact: Fact: The sum of angles in a triangle is 180 degrees.,Fact: Fact: It is not true that The sum of angles in a triangle is 180 degrees.,1
+Ottawa is the capital of Canada.,Ottawa is not the capital of Canada.,1
+Claim: Ottawa is the capital of India.,Claim: Ottawa is not the capital of India.,0
+7 is a prime number.,It is not true that 7 is a prime number.,1
+10 is less than 7.,It is not true that 10 is less than 7.,0
+Tokyo is the capital of Spain.,Tokyo is not the capital of Spain.,0
+Claim: Claim: Ottawa is the capital of India.,Claim: Claim: Ottawa is not the capital of India.,0
+Fact: The Great Depression started in 1929.,Fact: It is not true that The Great Depression started in 1929.,1
+Fact: Mexico City is the capital of Mexico.,Fact: Mexico City is not the capital of Mexico.,1
+Fact: Fact: 7 is a prime number.,Fact: Fact: It is not true that 7 is a prime number.,1
+A triangle has four sides.,It is not true that A triangle has four sides.,0
+Nairobi is the capital of Egypt.,Nairobi is not the capital of Egypt.,0
+Claim: A right angle measures 45 degrees.,Claim: It is not true that A right angle measures 45 degrees.,0
+The sum of angles in a triangle is 180 degrees.,It is not true that The sum of angles in a triangle is 180 degrees.,1
+Claim: Claim: Sharks are mammals.,Claim: Claim: It is not true that Sharks are mammals.,0
+Madrid is the capital of Turkey.,Madrid is not the capital of Turkey.,0
+Cairo is the capital of Egypt.,Cairo is not the capital of Egypt.,1
+Plants do photosynthesis only at night.,It is not true that Plants do photosynthesis only at night.,0
+Claim: Claim: Claim: Helsinki is the capital of Canada.,Claim: Claim: Claim: Helsinki is not the capital of Canada.,0
+0 is an even number.,It is not true that 0 is an even number.,1
+Fact: The French Revolution began in 1789.,Fact: It is not true that The French Revolution began in 1789.,1
+Fact: 7 is a prime number.,Fact: It is not true that 7 is a prime number.,1
+Claim: Ankara is the capital of France.,Claim: Ankara is not the capital of France.,0
+Lisbon is the capital of Mexico.,Lisbon is not the capital of Mexico.,0
+Claim: Claim: Madrid is the capital of Turkey.,Claim: Claim: Madrid is not the capital of Turkey.,0
+Fact: The Pacific Ocean is the largest ocean.,Fact: It is not true that The Pacific Ocean is the largest ocean.,1
+Nairobi is the capital of Kenya.,Nairobi is not the capital of Kenya.,1
+Mexico City is the capital of Argentina.,Mexico City is not the capital of Argentina.,0
+Fact: Fact: A right angle measures 90 degrees.,Fact: Fact: It is not true that A right angle measures 90 degrees.,1
+Fact: Sharks are fish.,Fact: It is not true that Sharks are fish.,1
+Fact: Fact: Helsinki is the capital of Finland.,Fact: Fact: Helsinki is not the capital of Finland.,1
+Claim: Claim: The human heart has two chambers.,Claim: Claim: It is not true that The human heart has two chambers.,0
+Ottawa is the capital of India.,Ottawa is not the capital of India.,0
+Fact: Fact: Fact: Fact: Fact: A right angle measures 90 degrees.,Fact: Fact: Fact: Fact: Fact: It is not true that A right angle measures 90 degrees.,1
+The square root of 9 is 3.,It is not true that The square root of 9 is 3.,1
+Fact: Fact: Paris is the capital of France.,Fact: Fact: Paris is not the capital of France.,1
+Claim: Claim: Lisbon is the capital of Mexico.,Claim: Claim: Lisbon is not the capital of Mexico.,0
+Fact: Fact: Fact: Fact: Fact: A right angle measures 90 degrees.,Fact: Fact: Fact: Fact: Fact: It is not true that A right angle measures 90 degrees.,1
+Claim: Claim: Claim: Lisbon is the capital of Mexico.,Claim: Claim: Claim: Lisbon is not the capital of Mexico.,0
+Fact: Fact: Plants perform photosynthesis.,Fact: Fact: It is not true that Plants perform photosynthesis.,1
+Fact: Fact: Fact: A triangle has three sides.,Fact: Fact: Fact: It is not true that A triangle has three sides.,1
+Water freezes at 0 degrees Celsius.,It is not true that Water freezes at 0 degrees Celsius.,1
+Fact: The Sun is a star.,Fact: It is not true that The Sun is a star.,1
+The Earth is flat.,It is not true that The Earth is flat.,0
+Fact: The U.S. Declaration of Independence was signed in 1776.,Fact: It is not true that The U.S. Declaration of Independence was signed in 1776.,1
+Claim: Warsaw is the capital of Finland.,Claim: Warsaw is not the capital of Finland.,0
+Athens is the capital of Greece.,Athens is not the capital of Greece.,1
+Claim: Mercury is farther from the Sun than Saturn.,Claim: It is not true that Mercury is farther from the Sun than Saturn.,0
+Fact: Oslo is the capital of Norway.,Fact: Oslo is not the capital of Norway.,1
+The Sahara is a desert.,It is not true that The Sahara is a desert.,1
+100 divided by 4 equals 25.,It is not true that 100 divided by 4 equals 25.,1
+Claim: Claim: Claim: The Earth is flat.,Claim: Claim: Claim: It is not true that The Earth is flat.,0
+Claim: Claim: The industrial revolution started on Mars.,Claim: Claim: It is not true that The industrial revolution started on Mars.,0
+Paris is the capital of Greece.,Paris is not the capital of Greece.,0
+Claim: Claim: Ankara is the capital of France.,Claim: Claim: Ankara is not the capital of France.,0
+Sound travels faster than light.,It is not true that Sound travels faster than light.,0
+Fact: Fact: Buenos Aires is the capital of Argentina.,Fact: Fact: Buenos Aires is not the capital of Argentina.,1
+Fact: Fact: Sharks are fish.,Fact: Fact: It is not true that Sharks are fish.,1
+Fact: 100 divided by 4 equals 25.,Fact: It is not true that 100 divided by 4 equals 25.,1
+Fact: Fact: A triangle has three sides.,Fact: Fact: It is not true that A triangle has three sides.,1
+Berlin is the capital of Germany.,Berlin is not the capital of Germany.,1
+Water boils at 100 degrees Celsius at sea level.,It is not true that Water boils at 100 degrees Celsius at sea level.,1
+Fact: Warsaw is the capital of Poland.,Fact: Warsaw is not the capital of Poland.,1
+Brasilia is the capital of Poland.,Brasilia is not the capital of Poland.,0
+The industrial revolution started in Britain.,It is not true that The industrial revolution started in Britain.,1
+Light travels faster than sound.,It is not true that Light travels faster than sound.,1
+Fact: Fact: The Titanic sank in 1912.,Fact: Fact: It is not true that The Titanic sank in 1912.,1
+2 plus 2 equals 5.,It is not true that 2 plus 2 equals 5.,0
+7 is not a prime number.,It is not true that 7 is not a prime number.,0
+Claim: The Sun is a planet.,Claim: It is not true that The Sun is a planet.,0
+Claim: Warsaw is the capital of Finland.,Claim: Warsaw is not the capital of Finland.,0
+Fact: Fact: Fact: Fact: The Titanic sank in 1912.,Fact: Fact: Fact: Fact: It is not true that The Titanic sank in 1912.,1
+Fact: The Great Depression started in 1929.,Fact: It is not true that The Great Depression started in 1929.,1
+Fact: A right angle measures 90 degrees.,Fact: It is not true that A right angle measures 90 degrees.,1
+Fact: Fact: Fact: New Delhi is the capital of India.,Fact: Fact: Fact: New Delhi is not the capital of India.,1
+Claim: Claim: Claim: 0 is an odd number.,Claim: Claim: Claim: It is not true that 0 is an odd number.,0
+Claim: Claim: Stockholm is the capital of Italy.,Claim: Claim: Stockholm is not the capital of Italy.,0
+A right angle measures 90 degrees.,It is not true that A right angle measures 90 degrees.,1
+Pi is approximately 3.14.,It is not true that Pi is approximately 3.14.,1
+Claim: Paris is the capital of Greece.,Claim: Paris is not the capital of Greece.,0
+Fact: Paris is the capital of France.,Fact: Paris is not the capital of France.,1
+10 is greater than 7.,It is not true that 10 is greater than 7.,1
+Claim: DNA is made only of protein.,Claim: It is not true that DNA is made only of protein.,0
+Claim: Lisbon is the capital of Mexico.,Claim: Lisbon is not the capital of Mexico.,0
+Claim: The human heart has two chambers.,Claim: It is not true that The human heart has two chambers.,0
+Claim: Claim: The Earth is flat.,Claim: Claim: It is not true that The Earth is flat.,0
+Claim: Warsaw is the capital of Finland.,Claim: Warsaw is not the capital of Finland.,0
+Fact: Fact: A triangle has three sides.,Fact: Fact: It is not true that A triangle has three sides.,1
+Claim: The Moon is made of cheese.,Claim: It is not true that The Moon is made of cheese.,0
+DNA is made only of protein.,It is not true that DNA is made only of protein.,0
+Claim: Claim: Claim: Claim: Whales are reptiles.,Claim: Claim: Claim: Claim: It is not true that Whales are reptiles.,0
+Fact: Fact: Fact: Paris is the capital of France.,Fact: Fact: Fact: Paris is not the capital of France.,1
+Fact: Fact: The U.S. Declaration of Independence was signed in 1776.,Fact: Fact: It is not true that The U.S. Declaration of Independence was signed in 1776.,1
+Fact: Fact: The French Revolution began in 1789.,Fact: Fact: It is not true that The French Revolution began in 1789.,1
+Claim: Claim: Ottawa is the capital of India.,Claim: Claim: Ottawa is not the capital of India.,0
+Fact: Fact: 10 is greater than 7.,Fact: Fact: It is not true that 10 is greater than 7.,1
+Claim: Claim: Claim: Lisbon is the capital of Mexico.,Claim: Claim: Claim: Lisbon is not the capital of Mexico.,0
+Claim: Claim: The Moon is made of cheese.,Claim: Claim: It is not true that The Moon is made of cheese.,0
+Pi is exactly 4.,It is not true that Pi is exactly 4.,0
+Fact: 7 is a prime number.,Fact: It is not true that 7 is a prime number.,1
+Claim: Stockholm is the capital of Italy.,Claim: Stockholm is not the capital of Italy.,0
+Claim: Claim: The sum of angles in a triangle is 90 degrees.,Claim: Claim: It is not true that The sum of angles in a triangle is 90 degrees.,0
+5 times 6 equals 30.,It is not true that 5 times 6 equals 30.,1
+Claim: Brasilia is the capital of Poland.,Claim: Brasilia is not the capital of Poland.,0
+Claim: Stockholm is the capital of Italy.,Claim: Stockholm is not the capital of Italy.,0
+Claim: The human heart has two chambers.,Claim: It is not true that The human heart has two chambers.,0
+Tokyo is the capital of Japan.,Tokyo is not the capital of Japan.,1
+The Pacific Ocean is the largest ocean.,It is not true that The Pacific Ocean is the largest ocean.,1
+Claim: Claim: Ottawa is the capital of India.,Claim: Claim: Ottawa is not the capital of India.,0
+An octagon has six sides.,It is not true that An octagon has six sides.,0
+Fact: Fact: New Delhi is the capital of India.,Fact: Fact: New Delhi is not the capital of India.,1
+Claim: New Delhi is the capital of Portugal.,Claim: New Delhi is not the capital of Portugal.,0
+Claim: Claim: Mars is the largest planet in the Solar System.,Claim: Claim: It is not true that Mars is the largest planet in the Solar System.,0
+Fact: A triangle has three sides.,Fact: It is not true that A triangle has three sides.,1
+Stockholm is the capital of Italy.,Stockholm is not the capital of Italy.,0
+Fact: Stockholm is the capital of Sweden.,Fact: Stockholm is not the capital of Sweden.,1
+Fact: Fact: Fact: Buenos Aires is the capital of Argentina.,Fact: Fact: Fact: Buenos Aires is not the capital of Argentina.,1
+Claim: Claim: A right angle measures 45 degrees.,Claim: Claim: It is not true that A right angle measures 45 degrees.,0
+Claim: Claim: Helsinki is the capital of Canada.,Claim: Claim: Helsinki is not the capital of Canada.,0
+Fact: Mexico City is the capital of Mexico.,Fact: Mexico City is not the capital of Mexico.,1
+Fact: The sum of angles in a triangle is 180 degrees.,Fact: It is not true that The sum of angles in a triangle is 180 degrees.,1
+Fact: A triangle has three sides.,Fact: It is not true that A triangle has three sides.,1
+Claim: Madrid is the capital of Turkey.,Claim: Madrid is not the capital of Turkey.,0
+Claim: Brasilia is the capital of Poland.,Claim: Brasilia is not the capital of Poland.,0
+Claim: Gold is a gas at room temperature.,Claim: It is not true that Gold is a gas at room temperature.,0
+Claim: Claim: Claim: Madrid is the capital of Turkey.,Claim: Claim: Claim: Madrid is not the capital of Turkey.,0
+Rome is the capital of Sweden.,Rome is not the capital of Sweden.,0
+Claim: Plants do photosynthesis only at night.,Claim: It is not true that Plants do photosynthesis only at night.,0
+Claim: The U.S. Declaration of Independence was signed in 1876.,Claim: It is not true that The U.S. Declaration of Independence was signed in 1876.,0
+The Earth orbits the Sun.,It is not true that The Earth orbits the Sun.,1
+Claim: Claim: Ancient Egypt built skyscrapers of glass.,Claim: Claim: It is not true that Ancient Egypt built skyscrapers of glass.,0
+Claim: Claim: The first moon landing happened in 1959.,Claim: Claim: It is not true that The first moon landing happened in 1959.,0
+Fact: Water freezes at 0 degrees Celsius.,Fact: It is not true that Water freezes at 0 degrees Celsius.,1
+Claim: Claim: Whales are reptiles.,Claim: Claim: It is not true that Whales are reptiles.,0
+Fact: Nairobi is the capital of Kenya.,Fact: Nairobi is not the capital of Kenya.,1
+Helsinki is the capital of Canada.,Helsinki is not the capital of Canada.,0
+Fact: Fact: Fact: Mexico City is the capital of Mexico.,Fact: Fact: Fact: Mexico City is not the capital of Mexico.,1
+Claim: The Great Depression started in 1829.,Claim: It is not true that The Great Depression started in 1829.,0
+An octagon has eight sides.,It is not true that An octagon has eight sides.,1
+Claim: Claim: Claim: Whales are reptiles.,Claim: Claim: Claim: It is not true that Whales are reptiles.,0
+A triangle has three sides.,It is not true that A triangle has three sides.,1
+Fact: Fact: Ankara is the capital of Turkey.,Fact: Fact: Ankara is not the capital of Turkey.,1
+The first moon landing happened in 1969.,It is not true that The first moon landing happened in 1969.,1
+Claim: Whales are reptiles.,Claim: It is not true that Whales are reptiles.,0
+Claim: The Berlin Wall fell in 1970.,Claim: It is not true that The Berlin Wall fell in 1970.,0
+Fact: The Titanic sank in 1912.,Fact: It is not true that The Titanic sank in 1912.,1
+Claim: Claim: Madrid is the capital of Turkey.,Claim: Claim: Madrid is not the capital of Turkey.,0
+100 divided by 4 equals 40.,It is not true that 100 divided by 4 equals 40.,0
+The French Revolution began in 1689.,It is not true that The French Revolution began in 1689.,0
+Claim: Claim: The Earth is flat.,Claim: Claim: It is not true that The Earth is flat.,0
+The human heart has four chambers.,It is not true that The human heart has four chambers.,1
+Claim: Claim: Claim: Lisbon is the capital of Mexico.,Claim: Claim: Claim: Lisbon is not the capital of Mexico.,0
+Fact: The sum of angles in a triangle is 180 degrees.,Fact: It is not true that The sum of angles in a triangle is 180 degrees.,1
+Claim: Claim: Ankara is the capital of France.,Claim: Claim: Ankara is not the capital of France.,0
+Bats are mammals.,It is not true that Bats are mammals.,1
+Claim: Ancient Egypt built skyscrapers of glass.,Claim: It is not true that Ancient Egypt built skyscrapers of glass.,0
+Claim: Claim: A right angle measures 45 degrees.,Claim: Claim: It is not true that A right angle measures 45 degrees.,0
+Claim: Claim: Ancient Egypt built skyscrapers of glass.,Claim: Claim: It is not true that Ancient Egypt built skyscrapers of glass.,0
+Jupiter is the largest planet in the Solar System.,It is not true that Jupiter is the largest planet in the Solar System.,1
+Fact: Fact: Nairobi is the capital of Kenya.,Fact: Fact: Nairobi is not the capital of Kenya.,1
+Fact: Fact: The first moon landing happened in 1969.,Fact: Fact: It is not true that The first moon landing happened in 1969.,1
+Fact: Fact: Fact: A right angle measures 90 degrees.,Fact: Fact: Fact: It is not true that A right angle measures 90 degrees.,1
+Fact: Nairobi is the capital of Kenya.,Fact: Nairobi is not the capital of Kenya.,1
+The first iPhone was released in 1980.,It is not true that The first iPhone was released in 1980.,0
